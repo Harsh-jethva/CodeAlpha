@@ -34,28 +34,10 @@ A fully functional **basic network packet sniffer** built using Python to captur
 
 ---
 
-### ✅ Task 2: Phishing Awareness Training
-📁 `Task-2-Phishing-Awareness-Training`
 
-An interactive **cybersecurity awareness website** focused on phishing attacks and online safety.
 
-#### Features:
-- Understanding phishing attacks
-- Identifying fake emails
-- Fake website detection tips
-- Social engineering awareness
-- Cybersecurity best practices
-- Interactive learning experience
-
-#### Technologies Used:
-- HTML
-- CSS
-- JavaScript
-
----
-
-### ✅ Task 3: Secure Coding Review
-📁 `Task-3-Secure-Coding-Review`
+### ✅ Task 2: Secure Coding Review
+📁 `Task-2-Secure-Coding-Review`
 
 A project focused on identifying **security vulnerabilities in code** and providing secure coding recommendations.
 
@@ -91,8 +73,7 @@ A project focused on identifying **security vulnerabilities in code** and provid
 ```bash
 CodeAlpha_Tasks/
 │── Task-1-Basic-Network-Sniffer/
-│── Task-2-Phishing-Awareness-Training/
-│── Task-3-Secure-Coding-Review/
+│── Task-2-Secure-Coding-Review/
 ```
 
 ---
